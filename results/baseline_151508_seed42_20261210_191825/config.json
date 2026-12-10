@@ -1,0 +1,21 @@
+{
+  "method": "AWCST_independent_reimplementation",
+  "dataset": "DLPFC_151508",
+  "stage": "development",
+  "seed": 42,
+  "epochs": 600,
+  "lr": 0.001,
+  "latent_dim": 50,
+  "heads": 5,
+  "noise_std": 0.1,
+  "lambda": 0.015,
+  "temperature": 0.05,
+  "optimizer": "Adam",
+  "torch": "2.7.1+cu126",
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "code_sha256": {
+    "prepare_data.py": "b1044fa7c0ce372d4110bd15d719fe0963f12f9de985078062a6e85b9122c03c",
+    "model.py": "1905c8b5fc8ccf649951554c08e82b44c83be503aab47b7bd4aa757a4eb329de",
+    "losses.py": "49635193859d5ccf904e5197a28a3c3f7134d3f104f7c32284093ed332aaf010"
+  }
+}

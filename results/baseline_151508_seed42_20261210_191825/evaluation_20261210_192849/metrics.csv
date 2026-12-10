@@ -1,0 +1,3 @@
+method,dataset,input,cluster_model,seed,oracle_k,n_valid,n_clusters,ARI,NMI
+AWCST_independent_reimplementation,151508,reconstruction_pca50,EEE,42,7,4381,7,0.19102490410597242,0.39806510738247675
+AWCST_independent_reimplementation,151508,embedding,EEE,42,7,4381,7,0.12694997057521928,0.22357481965314369

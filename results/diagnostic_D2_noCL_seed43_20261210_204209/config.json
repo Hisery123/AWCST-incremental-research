@@ -1,0 +1,12 @@
+{
+  "experiment": "D2_no_contrastive",
+  "stage": "development",
+  "seed": 43,
+  "epochs": 600,
+  "lr": 0.001,
+  "lambda": 0.0,
+  "temperature": 0.05,
+  "rec_divisor": 3000,
+  "oracle_k": 7,
+  "baseline": "baseline_151508_seed42_20261210_191825"
+}

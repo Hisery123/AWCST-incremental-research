@@ -1,0 +1,3 @@
+method,dataset,input,cluster_model,train_seed,cluster_seed,oracle_k,n_valid,n_clusters,ARI,NMI
+D2_seed44,151508,reconstruction_pca50,EEE,44,42,7,4381,7,0.2377877485401471,0.5048795297740553
+D2_seed44,151508,embedding,EEE,44,42,7,4381,7,0.17066300868682008,0.2428399146848618

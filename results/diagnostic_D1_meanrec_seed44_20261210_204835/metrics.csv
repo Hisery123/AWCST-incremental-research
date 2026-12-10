@@ -1,0 +1,3 @@
+method,input,seed,oracle_k,ARI,NMI
+D1_meanrec,reconstruction_pca50,44,7,0.3569529895718635,0.4779508461745537
+D1_meanrec,embedding,44,7,0.3642333740159335,0.43269074874990227

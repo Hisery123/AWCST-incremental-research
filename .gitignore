@@ -1,0 +1,23 @@
+# Generated data and checkpoints: keep local; upload only after permission/size audit
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.h5ad
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.pdf
+*.zip
+features.csv
+*_features.csv
+clusters.txt
+*_clusters.txt
+*_predictions.csv
+spot_ids.csv
+# Do not commit personal credentials
+*.pem
+*.key
