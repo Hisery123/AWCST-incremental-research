@@ -1,3 +1,12 @@
+## 最新补记：P0 全部24次训练完成（用户末次终端日志）
+
+- 8个变体×3个技术种子，两个批次均 FAILED RUNS: none，终端打印的144个无 refine ARI 均有限。尚未核查完整 all_metrics.csv 的 NMI、refine、status、config 等；不把终端值当原始完整 CSV。
+- 按事前主指标 rec_pca20/mclust_EEE/none，P0_normall 均值最高 .4913（SD .0283）；P0_sym .4763（.0185），P0_fixedw .4717（.0352），P0_legacy .4123（.1382），P0_graphst .3357（.1075）。全改 graphst 明显低于 normall，非所有配置差距均小于种子SD，故暂推荐 normall 为 M0（norm_scope=all, zero_center=1, sym=0, global_mmd，其他参数保持默认），待完整CSV确认后锁定；不是创新，不是已超过师姐原版，也不代表其他切片有效。PCA50 历史协议 sym 均值 .5090 最高，但不据此改变主指标。
+- **接手第一步：不重跑P0。** 汇总并归档本地 all_metrics.csv、config、training_log 等（核查缺失、失败、重复）。P1 grid.py 当前 --base 仅支持 legacy/graphst，需显式增加 normall 配置并对照确认后再运行 P1；本次未改任何实验代码。准备其他三张开发切片。P1 仍为 0/120。继续执行导师认可的文献对照策略，不扩大外部基线复跑。
+- 详细24次终端数据已追加至 RESEARCH_JOURNAL/2026-12-10_evening.md。统计仅以终端三位小数值计算，SD为样本SD；一张开发切片，非独立生物学重复。
+
+---
+
 # PROJECT_STATE — 2026-12-10 晚间检查点（用户实验机）
 
 本节为最新状态，覆盖下方旧记录中“未运行真实数据”“未推送”及外部基线复跑计划等过时描述。Claude 文件名中的 2026-12-11 保留原样；不据此推断实验日期。
