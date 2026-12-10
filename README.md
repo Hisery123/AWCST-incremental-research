@@ -14,3 +14,6 @@ AGENTS.md → PROJECT_STATE.md → RESEARCH_JOURNAL/2026-12-10.md → EXPERIMENT
 
 ## 存档边界
 Git 计划保留脚本、配置、训练日志、指标及研究文档。原始数据、模型、特征矩阵和逐位点预测默认留在本地，另行备份；未核实许可不公开分享。当前包仅为文档归档，不含用户本地代码或原始结果文件；尚未初始化或推送 Git。
+
+## 2026-12-11 更新入口
+PROJECT_STATE.md（最新状态）→ CANDIDATE_DESIGN_20261211.md（诊断与候选机制）→ LITERATURE_SCAN_20261211.md（初步查新，待交叉审查）→ EXPERIMENT_PLAN_V2_20261211.md（协议核查与筛选方案、事前判据）→ v2/README.md（统一运行器，路径由环境变量给定）。v2 代码尚未在真实数据上运行。

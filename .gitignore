@@ -21,3 +21,9 @@ spot_ids.csv
 # Do not commit personal credentials
 *.pem
 *.key
+
+# v2 local outputs
+results_v2_smoke/
+pred_*.txt
+spot_weight_s.txt
+spot_gate_s.txt
