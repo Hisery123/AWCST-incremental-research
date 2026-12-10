@@ -52,7 +52,9 @@ if __name__ == "__main__":
     ap.add_argument("--only", nargs="*", help="subset of variant names")
     ap.add_argument("--epochs", type=int, default=600)
     ap.add_argument("--label_key")
+    ap.add_argument("--h5ad", help="explicit file; only valid with a single slice")
     g = ap.parse_args()
+    assert not (g.h5ad and len(g.slices) > 1), "--h5ad needs exactly one slice"
     variants = P0 if g.stage == "P0" else p1(g.base)
     if g.only:
         variants = {k: v for k, v in variants.items() if k in g.only}
@@ -62,6 +64,8 @@ if __name__ == "__main__":
             for tag, kw in variants.items():
                 argv = ["--slice", sl, "--seed", str(seed), "--tag", tag,
                         "--epochs", str(g.epochs)]
+                if g.h5ad:
+                    argv += ["--h5ad", g.h5ad]
                 if g.label_key:
                     argv += ["--label_key", g.label_key]
                 for k, v in kw.items():
