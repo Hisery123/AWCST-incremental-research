@@ -1,3 +1,29 @@
+# PROJECT_STATE — 2026-12-12（Claude 复审后，最新）
+
+## 结论
+**当前增量创新路线（修改 AWCST 的对比损失、视图加权、融合模块以获得稳定精度提升）：NO-GO。** 依据与全部数字见 REVIEW_GO_NOGO_20261212.md（含“复审补充”一节）。
+
+## 已确认的事实（均由 results_v2/all_metrics.csv 复算）
+- P0 24 次 + P1 120 次训练齐全，600 轮，mclust 全部成功，无重复组合。P1 母体为 normall 协议，参照为 M0_fixedw（主指标平均 ARI 0.4736）。
+- 按事前标准，10 个 P1 变体无一通过。最好的 C_gate：ΔARI +0.0148、6/12 胜出、ΔNMI +0.0251、训练时间 −55.8%。
+- 重构矩阵聚类对模块不敏感（K-means 下各变体 ΔARI 在 −0.006～+0.011）；模块改善的是融合嵌入（emb/mclust：C_gate +0.112、11/12；B_excl2 +0.077、10/12），但没有传到主指标。
+- 四张开发切片主指标均值 0.474（refine 后 0.487），学位论文表 5.1 同切片均值 0.63。差距系统性存在，无源码无法归因。
+
+## 待办（按顺序）
+1. **用户在实验机运行零训练检查**（不训练模型）：
+   `cd D:\paper\AWCST_reproduction\v2`，设置 `AWCST_DATA_DIR=D:\paper\data\DLPFC`、`AWCST_OUT_DIR=D:\paper\AWCST_reproduction\results_v2`、`RSCRIPT`，执行
+   `python zero_train_check.py --slices 151507 151508 151669 151673`，把控制台输出和 `zero_train_check_*/` 下两个 CSV 提交到仓库。判读规则在脚本输出末尾，已事前固定。
+2. 补记 14 个 `retry_*_151673_*.log` 的重跑原因。
+3. 与导师确定第五章走向（三选一，均未决定）：更换为源码完整的母体重新做增量；把论断改为“等精度轻量化”（复审 F 节，需在 8 张未用切片上确认）；或放弃自主方法章。
+4. 不再提出或测试新的对比损失/加权模块。不得事后放宽 EXPERIMENT_PLAN_V2 的保留标准，不得把嵌入指标上的事后发现当作已验证结论。
+
+## 给接手者的阅读顺序
+REVIEW_GO_NOGO_20261212.md → RESEARCH_JOURNAL/2026-12-12.md → EXPERIMENT_PLAN_V2_20261211.md → v2/README.md → results_v2/all_metrics.csv。CANDIDATE_DESIGN_20261211.md 中对 A+B 的推荐已被实验否定，仅作历史记录。
+
+---
+
+# 历史检查点（原文保留）
+
 ## 最新补记：P0 全部24次训练完成（用户末次终端日志）
 
 - 8个变体×3个技术种子，两个批次均 FAILED RUNS: none，终端打印的144个无 refine ARI 均有限。尚未核查完整 all_metrics.csv 的 NMI、refine、status、config 等；不把终端值当原始完整 CSV。

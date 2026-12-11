@@ -6,6 +6,7 @@
 - `grid.py`：按阶段批量运行（P0 协议核查、P1 机制筛选）。
 - `summarize.py`：按事前固定的主指标汇总 `all_metrics.csv`，输出每个变体相对参照变体的配对差、胜出次数和按供体的均值。
 - `RUNBOOK_P0.md`：在实验机上运行 P0 的逐步操作与成功判据。
+- `zero_train_check.py`：零训练检查（平滑 PCA 基线；基于已有预测的多种子共识）。不训练模型，输出到新的 `zero_train_check_<时间>/` 目录。
 - `make_synthetic.py`：生成合成分层切片，仅用于冒烟测试，不作为任何证据。
 
 ## 环境变量
