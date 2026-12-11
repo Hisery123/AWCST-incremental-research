@@ -1,0 +1,7 @@
+library(mclust)
+args <- commandArgs(trailingOnly=TRUE)
+set.seed(as.integer(args[4]))
+x <- as.matrix(read.csv(args[1], header=FALSE))
+fit <- Mclust(x, G=as.integer(args[3]), modelNames="EEE", verbose=FALSE)
+if (is.null(fit$classification)) stop("mclust did not return classifications")
+write.table(fit$classification, file=args[2], row.names=FALSE, col.names=FALSE)

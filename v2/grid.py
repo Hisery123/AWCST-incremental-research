@@ -28,7 +28,7 @@ P0 = {
 
 
 def p1(base):
-    b = GRAPHST if base == "graphst" else LEGACY
+    b = {"legacy": LEGACY, "graphst": GRAPHST, "normall": P0["P0_normall"]}[base]
     return {
         "M0_base":        b,
         "M0_fixedw":      dict(b, weight="fixed"),
@@ -46,7 +46,7 @@ def p1(base):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--stage", choices=["P0", "P1"], required=True)
-    ap.add_argument("--base", choices=["legacy", "graphst"], default="graphst")
+    ap.add_argument("--base", choices=["legacy", "graphst", "normall"], default="graphst")
     ap.add_argument("--slices", nargs="+", required=True)
     ap.add_argument("--seeds", nargs="+", type=int, default=[42, 43, 44])
     ap.add_argument("--only", nargs="*", help="subset of variant names")

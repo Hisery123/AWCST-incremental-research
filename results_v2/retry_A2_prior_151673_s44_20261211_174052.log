@@ -1,0 +1,4 @@
+D:\paper\conda_envs\STAGATE_PyG\lib\functools.py:889: UserWarning: zero-centering a sparse array/matrix densifies it.
+  return dispatch(args[0].__class__)(*args, **kw)
+[A2_prior 151673 s44] 42s  rec_pca20/kmeans/none=0.403  rec_pca20/mclust_EEE/none=0.523  rec_pca50/kmeans/none=0.402  rec_pca50/mclust_EEE/none=0.516  emb/kmeans/none=0.396  emb/mclust_EEE/none=0.497
+FAILED RUNS: none
