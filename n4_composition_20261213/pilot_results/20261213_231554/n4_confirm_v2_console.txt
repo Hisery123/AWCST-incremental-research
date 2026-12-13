@@ -1,0 +1,218 @@
+72 151674 151675 151676 2>&1 | Tee-Object -FilePath "D:\paper\n4_confirm_v2_console.txt"
+>> }
+From https://github.com/Hisery123/AWCST-incremental-research
+ * branch            main       -> FETCH_HEAD
+Already up to date.
+[151507] cellcharter_v032_151507_seed22911_oracleK7: OK | labels=D:\paper\data\DLPFC\151507.h5ad
+[151508] cellcharter_151508_scvi22911_features_v2: OK | labels=D:\paper\data\DLPFC\151508.h5ad
+[151669] cellcharter_151669_scvi22911_features_batch_v1: OK | labels=D:\paper\data\DLPFC\151669.h5ad
+[151673] cellcharter_151673_scvi22911_features_batch_v1: OK | labels=D:\paper\data\DLPFC\151673.h5ad
+[151509] cellcharter_151509_scvi22911_features_batch_v1: OK | labels=D:\paper\ST_Benchmark_Planning\mvp\data\151509\manual_layer_annotations.csv
+[151510] cellcharter_151510_scvi22911_features_batch_v1: OK | labels=D:\paper\ST_Benchmark_Planning\mvp\data\151510\manual_layer_annotations.csv
+[151670] cellcharter_151670_scvi22911_features_batch_v1: OK | labels=D:\paper\ST_Benchmark_Planning\mvp\data\151670\manual_layer_annotations.csv
+[151671] cellcharter_151671_scvi22911_features_batch_v1: OK | labels=D:\paper\ST_Benchmark_Planning\mvp\data\151671\manual_layer_annotations.csv
+[151672] cellcharter_151672_scvi22911_features_batch_v1: OK | labels=D:\paper\ST_Benchmark_Planning\mvp\data\151672\manual_layer_annotations.csv
+[151674] cellcharter_151674_scvi22911_features_batch_v1: OK | labels=D:\paper\ST_Benchmark_Planning\mvp\data\151674\manual_layer_annotations.csv
+[151675] cellcharter_151675_scvi22911_features_batch_v1: OK | labels=D:\paper\ST_Benchmark_Planning\mvp\data\151675\manual_layer_annotations.csv
+[151676] cellcharter_151676_scvi22911_features_batch_v1: OK | labels=D:\paper\ST_Benchmark_Planning\mvp\data\151676\manual_layer_annotations.csv
+[151507] {'slice': '151507', 'donor': 'D1', 'dev': True, 'spots': 4226, 'labelled': 4221, 'oracle_K': 7, 'edges': 12385, 'aggregate_max_abs_diff_vs_cache': 1.1920928999487046e-07, 'comp_missing_spots': 0, 'comp_missing_global': 0, 'comp_missing_nnls': 0, 'spot_order_equal': 'not_checked(no spot_order.csv)', 'label_source': 'D:\\paper\\data\\DLPFC\\151507.h5ad', 'aligned_label_sha256': '88269c9bc89a5a85816e24a5fee5b4bcf89d6edf0e461ed1e90effb41213b740'}
+[151508] {'slice': '151508', 'donor': 'D1', 'dev': True, 'spots': 4384, 'labelled': 4381, 'oracle_K': 7, 'edges': 12849, 'aggregate_max_abs_diff_vs_cache': 1.1920928999487046e-07, 'comp_missing_spots': 1, 'comp_missing_global': 1, 'comp_missing_nnls': 1, 'spot_order_equal': True, 'label_source': 'D:\\paper\\data\\DLPFC\\151508.h5ad', 'aligned_label_sha256': 'f9a49af2e1163bbb774774a04ab606cb0870605ba0463fbc7bfc867c76e5ba7a'}
+[151669] {'slice': '151669', 'donor': 'D2', 'dev': True, 'spots': 3661, 'labelled': 3636, 'oracle_K': 5, 'edges': 10597, 'aggregate_max_abs_diff_vs_cache': 1.1920928955078125e-07, 'comp_missing_spots': 0, 'comp_missing_global': 0, 'comp_missing_nnls': 0, 'spot_order_equal': True, 'label_source': 'D:\\paper\\data\\DLPFC\\151669.h5ad', 'aligned_label_sha256': '23ffd3911d50ce63ea74366136f0a87993bfb8179dfeb738c046147f405d05e2'}
+[151673] {'slice': '151673', 'donor': 'D3', 'dev': True, 'spots': 3639, 'labelled': 3611, 'oracle_K': 7, 'edges': 10562, 'aggregate_max_abs_diff_vs_cache': 1.1920928999487046e-07, 'comp_missing_spots': 0, 'comp_missing_global': 0, 'comp_missing_nnls': 0, 'spot_order_equal': True, 'label_source': 'D:\\paper\\data\\DLPFC\\151673.h5ad', 'aligned_label_sha256': '1cd60740150da0741c20636b48b525fc64bd673935cfca5173d5627f2b644e44'}
+[151509] {'slice': '151509', 'donor': 'D1', 'dev': False, 'spots': 4789, 'labelled': 4788, 'oracle_K': 7, 'edges': 14086, 'aggregate_max_abs_diff_vs_cache': 1.1920928999487046e-07, 'comp_missing_spots': 0, 'comp_missing_global': 0, 'comp_missing_nnls': 0, 'spot_order_equal': True, 'label_source': 'D:\\paper\\ST_Benchmark_Planning\\mvp\\data\\151509\\manual_layer_annotations.csv', 'aligned_label_sha256': '022b0b17ac8c6f0e049ae2fd3a5645e249c5cf619108c000c87b15b26aa3ea16'}
+[151510] {'slice': '151510', 'donor': 'D1', 'dev': False, 'spots': 4634, 'labelled': 4595, 'oracle_K': 7, 'edges': 13599, 'aggregate_max_abs_diff_vs_cache': 1.1920928999487046e-07, 'comp_missing_spots': 1, 'comp_missing_global': 1, 'comp_missing_nnls': 1, 'spot_order_equal': True, 'label_source': 'D:\\paper\\ST_Benchmark_Planning\\mvp\\data\\151510\\manual_layer_annotations.csv', 'aligned_label_sha256': '81ee92abcba8dba5ef3eded6c920a8216ce3f4fd93d84a128db58c48128b2597'}
+[151670] {'slice': '151670', 'donor': 'D2', 'dev': False, 'spots': 3498, 'labelled': 3484, 'oracle_K': 5, 'edges': 10185, 'aggregate_max_abs_diff_vs_cache': 1.1920928955078125e-07, 'comp_missing_spots': 0, 'comp_missing_global': 0, 'comp_missing_nnls': 0, 'spot_order_equal': True, 'label_source': 'D:\\paper\\ST_Benchmark_Planning\\mvp\\data\\151670\\manual_layer_annotations.csv', 'aligned_label_sha256': 'f15eceaf067ec90be41eb8389bb929b153f4a0d31530d70034ccf45017d2b12f'}
+[151671] {'slice': '151671', 'donor': 'D2', 'dev': False, 'spots': 4110, 'labelled': 4093, 'oracle_K': 5, 'edges': 12026, 'aggregate_max_abs_diff_vs_cache': 1.1920928999487046e-07, 'comp_missing_spots': 0, 'comp_missing_global': 0, 'comp_missing_nnls': 0, 'spot_order_equal': True, 'label_source': 'D:\\paper\\ST_Benchmark_Planning\\mvp\\data\\151671\\manual_layer_annotations.csv', 'aligned_label_sha256': '795636871143db2816aa22319749041a4f984155ef41f036abb0df5f97ae15db'}
+[151672] {'slice': '151672', 'donor': 'D2', 'dev': False, 'spots': 4015, 'labelled': 3888, 'oracle_K': 5, 'edges': 11691, 'aggregate_max_abs_diff_vs_cache': 1.1920928999487046e-07, 'comp_missing_spots': 0, 'comp_missing_global': 0, 'comp_missing_nnls': 0, 'spot_order_equal': True, 'label_source': 'D:\\paper\\ST_Benchmark_Planning\\mvp\\data\\151672\\manual_layer_annotations.csv', 'aligned_label_sha256': '125058c3d07e020c4e90dc73481c173df1a1da402fe4858ba029e09ca58c0706'}
+[151674] {'slice': '151674', 'donor': 'D3', 'dev': False, 'spots': 3673, 'labelled': 3635, 'oracle_K': 7, 'edges': 10629, 'aggregate_max_abs_diff_vs_cache': 1.1920928999487046e-07, 'comp_missing_spots': 0, 'comp_missing_global': 0, 'comp_missing_nnls': 0, 'spot_order_equal': True, 'label_source': 'D:\\paper\\ST_Benchmark_Planning\\mvp\\data\\151674\\manual_layer_annotations.csv', 'aligned_label_sha256': '024f699ba09c3fa6565539c4f3c249d54020327b149175976e49f25c976c7e83'}
+[151675] {'slice': '151675', 'donor': 'D3', 'dev': False, 'spots': 3592, 'labelled': 3566, 'oracle_K': 7, 'edges': 10381, 'aggregate_max_abs_diff_vs_cache': 1.1920928955078125e-07, 'comp_missing_spots': 0, 'comp_missing_global': 0, 'comp_missing_nnls': 0, 'spot_order_equal': True, 'label_source': 'D:\\paper\\ST_Benchmark_Planning\\mvp\\data\\151675\\manual_layer_annotations.csv', 'aligned_label_sha256': 'c4666e2d5adc0d339548d50785bc3decb818e78326ff93f4851c68414d6435b6'}
+[151676] {'slice': '151676', 'donor': 'D3', 'dev': False, 'spots': 3460, 'labelled': 3431, 'oracle_K': 7, 'edges': 10026, 'aggregate_max_abs_diff_vs_cache': 1.1920928955078125e-07, 'comp_missing_spots': 0, 'comp_missing_global': 0, 'comp_missing_nnls': 0, 'spot_order_equal': True, 'label_source': 'D:\\paper\\ST_Benchmark_Planning\\mvp\\data\\151676\\manual_layer_annotations.csv', 'aligned_label_sha256': '6db7ae65e72824e4e322458d873e1f49308a8eb9530d35a9a984374396c372f3'}
+PREFLIGHT_PASSED: all requested inputs validated before fitting
+V1_REPLAY 151507 E_raw actual=0.458043 expected=0.4580
+V1_REPLAY 151507 EC_ctw_zp actual=0.479711 expected=0.4797
+[151507] L0-L2 done
+[151507] L0-L4 done
+V1_REPLAY 151508 E_raw actual=0.448793 expected=0.4488
+V1_REPLAY 151508 EC_ctw_zp actual=0.463285 expected=0.4633
+[151508] L0-L2 done
+[151508] L0-L4 done
+V1_REPLAY 151669 E_raw actual=0.291981 expected=0.2920
+V1_REPLAY 151669 EC_ctw_zp actual=0.348996 expected=0.3490
+[151669] L0-L2 done
+[151669] L0-L4 done
+V1_REPLAY 151673 E_raw actual=0.483564 expected=0.4836
+V1_REPLAY 151673 EC_ctw_zp actual=0.507733 expected=0.5077
+[151673] L0-L2 done
+[151673] L0-L4 done
+[151509] L0-L2 done
+[151509] L0-L4 done
+[151510] L0-L2 done
+[151510] L0-L4 done
+[151670] L0-L2 done
+[151670] L0-L4 done
+[151671] L0-L2 done
+[151671] L0-L4 done
+[151672] L0-L2 done
+[151672] L0-L4 done
+[151674] L0-L2 done
+[151674] L0-L4 done
+[151675] L0-L2 done
+[151675] L0-L4 done
+[151676] L0-L2 done
+[151676] L0-L4 done
+
+=========== input checks ===========
+ slice donor   dev  spots  labelled  oracle_K  edges  aggregate_max_abs_diff_vs_cache  comp_missing_spots  comp_missing_global  comp_missing_nnls               spot_order_equal                   
+                                             label_source                                             aligned_label_sha256
+151507    D1  True   4226      4221         7  12385                     1.192093e-07                   0                    0                  0 not_checked(no spot_order.csv)                   
+                          D:\paper\data\DLPFC\151507.h5ad 88269c9bc89a5a85816e24a5fee5b4bcf89d6edf0e461ed1e90effb41213b740
+151508    D1  True   4384      4381         7  12849                     1.192093e-07                   1                    1                  1                           True                   
+                          D:\paper\data\DLPFC\151508.h5ad f9a49af2e1163bbb774774a04ab606cb0870605ba0463fbc7bfc867c76e5ba7a
+151669    D2  True   3661      3636         5  10597                     1.192093e-07                   0                    0                  0                           True                   
+                          D:\paper\data\DLPFC\151669.h5ad 23ffd3911d50ce63ea74366136f0a87993bfb8179dfeb738c046147f405d05e2
+151673    D3  True   3639      3611         7  10562                     1.192093e-07                   0                    0                  0                           True                   
+                          D:\paper\data\DLPFC\151673.h5ad 1cd60740150da0741c20636b48b525fc64bd673935cfca5173d5627f2b644e44
+151509    D1 False   4789      4788         7  14086                     1.192093e-07                   0                    0                  0                           True D:\paper\ST_Benchmark_Planning\mvp\data\151509\manual_layer_annotations.csv 022b0b17ac8c6f0e049ae2fd3a5645e249c5cf619108c000c87b15b26aa3ea16
+151510    D1 False   4634      4595         7  13599                     1.192093e-07                   1                    1                  1                           True D:\paper\ST_Benchmark_Planning\mvp\data\151510\manual_layer_annotations.csv 81ee92abcba8dba5ef3eded6c920a8216ce3f4fd93d84a128db58c48128b2597
+151670    D2 False   3498      3484         5  10185                     1.192093e-07                   0                    0                  0                           True D:\paper\ST_Benchmark_Planning\mvp\data\151670\manual_layer_annotations.csv f15eceaf067ec90be41eb8389bb929b153f4a0d31530d70034ccf45017d2b12f
+151671    D2 False   4110      4093         5  12026                     1.192093e-07                   0                    0                  0                           True D:\paper\ST_Benchmark_Planning\mvp\data\151671\manual_layer_annotations.csv 795636871143db2816aa22319749041a4f984155ef41f036abb0df5f97ae15db
+151672    D2 False   4015      3888         5  11691                     1.192093e-07                   0                    0                  0                           True D:\paper\ST_Benchmark_Planning\mvp\data\151672\manual_layer_annotations.csv 125058c3d07e020c4e90dc73481c173df1a1da402fe4858ba029e09ca58c0706
+151674    D3 False   3673      3635         7  10629                     1.192093e-07                   0                    0                  0                           True D:\paper\ST_Benchmark_Planning\mvp\data\151674\manual_layer_annotations.csv 024f699ba09c3fa6565539c4f3c249d54020327b149175976e49f25c976c7e83
+151675    D3 False   3592      3566         7  10381                     1.192093e-07                   0                    0                  0                           True D:\paper\ST_Benchmark_Planning\mvp\data\151675\manual_layer_annotations.csv c4666e2d5adc0d339548d50785bc3decb818e78326ff93f4851c68414d6435b6
+151676    D3 False   3460      3431         7  10026                     1.192093e-07                   0                    0                  0                           True D:\paper\ST_Benchmark_Planning\mvp\data\151676\manual_layer_annotations.csv 6db7ae65e72824e4e322458d873e1f49308a8eb9530d35a9a984374396c372f3
+GMM converged: 1260/1260
+
+=========== HELD-OUT (8 slices not used in round 1) | L0-L2 | n_init=1 | n_slices=8 ===========
+               ARI     NMI  macroF1  minLayerF1      bP      bR     bF1  ARI_sd  seed_agreement_ARI  fit_sec
+arm
+E_raw       0.4384  0.5824   0.5652      0.1135  0.1020  0.2047  0.1314  0.0344              0.7554   0.3732
+E_zp        0.4325  0.5796   0.5714      0.1139  0.1070  0.1969  0.1354  0.0248              0.7635   0.3550
+EC_ctw_z    0.4316  0.5914   0.5662      0.0737  0.1056  0.1831  0.1308  0.0353              0.7174   0.9031
+EC_ctw_zp   0.4237  0.5871   0.5661      0.0890  0.1048  0.1770  0.1284  0.0315              0.7373   0.2685
+EC_shuf_zp  0.4357  0.5841   0.5793      0.0882  0.1053  0.2158  0.1398  0.0271              0.6402   0.2980
+EC_gs_zp    0.4187  0.5843   0.5635      0.0728  0.0992  0.1783  0.1237  0.0245              0.7478   0.2824
+EC_nnls_zp  0.4583  0.5766   0.5616      0.0361  0.0925  0.2407  0.1276  0.0190              0.7618   0.3981
+-- EC_ctw_zp minus E_raw: per-slice dARI, then summary
+   151509:+0.029  151510:+0.008  151670:-0.066  151671:-0.048  151672:+0.034  151674:-0.044  151675:-0.017  151676:-0.013
+   dARI=-0.0147 pos=3/8 donors+=1/3 (D1:+0.019 D2:-0.027 D3:-0.025) dNMI=+0.0046 dmacroF1=+0.0010 dbF1=-0.0030 dAgree=-0.0181
+-- EC_ctw_zp minus E_zp: per-slice dARI, then summary
+   151509:+0.033  151510:-0.015  151670:-0.004  151671:-0.033  151672:+0.025  151674:-0.045  151675:-0.007  151676:-0.023
+   dARI=-0.0088 pos=2/8 donors+=1/3 (D1:+0.009 D2:-0.004 D3:-0.025) dNMI=+0.0075 dmacroF1=-0.0053 dbF1=-0.0070 dAgree=-0.0262
+-- EC_ctw_zp minus EC_shuf_zp: per-slice dARI, then summary
+   151509:+0.024  151510:-0.036  151670:+0.024  151671:+0.010  151672:-0.006  151674:-0.064  151675:-0.022  151676:-0.027
+   dARI=-0.0120 pos=3/8 donors+=1/3 (D1:-0.006 D2:+0.010 D3:-0.038) dNMI=+0.0030 dmacroF1=-0.0132 dbF1=-0.0114 dAgree=+0.0972
+
+=========== HELD-OUT (8 slices not used in round 1) | L0-L2 | n_init=5 | n_slices=8 ===========
+               ARI     NMI  macroF1  minLayerF1      bP      bR     bF1  ARI_sd  seed_agreement_ARI  fit_sec
+arm
+E_raw       0.4538  0.5902   0.5819      0.1278  0.1071  0.2020  0.1353  0.0118              0.8790   1.7771
+E_zp        0.4507  0.5855   0.5846      0.1397  0.1109  0.1990  0.1378  0.0176              0.7899   1.7381
+EC_ctw_z    0.4391  0.5961   0.5731      0.1008  0.1090  0.1798  0.1318  0.0253              0.8010   4.4108
+EC_ctw_zp   0.4314  0.5915   0.5716      0.0600  0.1087  0.1882  0.1335  0.0226              0.8315   1.3081
+EC_shuf_zp  0.4396  0.5880   0.5818      0.1059  0.1054  0.2125  0.1393  0.0298              0.6420   1.3765
+EC_gs_zp    0.4234  0.5908   0.5591      0.0517  0.1021  0.1980  0.1296  0.0192              0.8880   1.3858
+EC_nnls_zp  0.3807  0.5152   0.5184      0.0413  0.0793  0.3029  0.1163  0.0447              0.7773   1.8765
+-- EC_ctw_zp minus E_raw: per-slice dARI, then summary
+   151509:+0.015  151510:+0.040  151670:-0.110  151671:-0.049  151672:+0.005  151674:-0.075  151675:-0.001  151676:-0.003
+   dARI=-0.0224 pos=3/8 donors+=1/3 (D1:+0.027 D2:-0.051 D3:-0.026) dNMI=+0.0013 dmacroF1=-0.0103 dbF1=-0.0018 dAgree=-0.0475
+-- EC_ctw_zp minus E_zp: per-slice dARI, then summary
+   151509:+0.043  151510:-0.007  151670:-0.007  151671:-0.034  151672:-0.016  151674:-0.070  151675:-0.039  151676:-0.025
+   dARI=-0.0193 pos=1/8 donors+=1/3 (D1:+0.018 D2:-0.019 D3:-0.045) dNMI=+0.0060 dmacroF1=-0.0131 dbF1=-0.0043 dAgree=+0.0416
+-- EC_ctw_zp minus EC_shuf_zp: per-slice dARI, then summary
+   151509:+0.016  151510:-0.015  151670:+0.035  151671:+0.011  151672:-0.003  151674:-0.059  151675:-0.013  151676:-0.038
+   dARI=-0.0082 pos=3/8 donors+=2/3 (D1:+0.001 D2:+0.014 D3:-0.037) dNMI=+0.0035 dmacroF1=-0.0102 dbF1=-0.0058 dAgree=+0.1895
+
+=========== HELD-OUT (8 slices not used in round 1) | L0-L4 | n_init=1 | n_slices=8 ===========
+               ARI     NMI  macroF1  minLayerF1      bP      bR     bF1  ARI_sd  seed_agreement_ARI  fit_sec
+arm
+E_raw       0.4393  0.5891   0.5726      0.1291  0.1002  0.1358  0.1128  0.0254              0.8047   0.8464
+E_zp        0.4417  0.5904   0.5729      0.1085  0.1041  0.1326  0.1138  0.0214              0.7871   0.7789
+EC_ctw_z    0.4458  0.6034   0.5736      0.0587  0.1074  0.1238  0.1134  0.0375              0.7582   1.2919
+EC_ctw_zp   0.4275  0.5979   0.5732      0.1187  0.0985  0.1155  0.1046  0.0231              0.7691   0.5228
+EC_shuf_zp  0.4431  0.5957   0.5705      0.0815  0.1070  0.1238  0.1129  0.0369              0.6353   0.5790
+EC_gs_zp    0.4148  0.5921   0.5569      0.0740  0.1044  0.1190  0.1093  0.0333              0.7677   0.5703
+EC_nnls_zp  0.4346  0.5761   0.5569      0.0261  0.0926  0.1663  0.1167  0.0159              0.8454   0.7892
+-- EC_ctw_zp minus E_raw: per-slice dARI, then summary
+   151509:+0.045  151510:-0.046  151670:-0.002  151671:-0.020  151672:+0.045  151674:-0.027  151675:-0.035  151676:-0.055
+   dARI=-0.0117 pos=2/8 donors+=1/3 (D1:-0.000 D2:+0.008 D3:-0.039) dNMI=+0.0088 dmacroF1=+0.0005 dbF1=-0.0083 dAgree=-0.0356
+-- EC_ctw_zp minus E_zp: per-slice dARI, then summary
+   151509:+0.047  151510:-0.055  151670:+0.041  151671:-0.017  151672:+0.047  151674:-0.015  151675:-0.097  151676:-0.065
+   dARI=-0.0142 pos=3/8 donors+=1/3 (D1:-0.004 D2:+0.024 D3:-0.059) dNMI=+0.0076 dmacroF1=+0.0003 dbF1=-0.0092 dAgree=-0.0180
+-- EC_ctw_zp minus EC_shuf_zp: per-slice dARI, then summary
+   151509:+0.039  151510:-0.028  151670:-0.004  151671:+0.036  151672:-0.034  151674:-0.040  151675:-0.076  151676:-0.018
+   dARI=-0.0156 pos=2/8 donors+=1/3 (D1:+0.006 D2:-0.001 D3:-0.045) dNMI=+0.0023 dmacroF1=+0.0027 dbF1=-0.0083 dAgree=+0.1338
+
+=========== DEV (4 round-1 slices) | L0-L2 | n_init=1 | n_slices=4 ===========
+               ARI     NMI  macroF1  minLayerF1      bP      bR     bF1  ARI_sd  seed_agreement_ARI  fit_sec
+arm
+E_raw       0.4206  0.5765   0.5380      0.0506  0.1017  0.2459  0.1411  0.0141              0.7202   0.3529
+E_zp        0.4290  0.5811   0.5648      0.0958  0.1031  0.2133  0.1356  0.0392              0.6847   0.4009
+EC_ctw_z    0.4243  0.5937   0.5622      0.0770  0.1075  0.1732  0.1320  0.0214              0.7862   0.7915
+EC_ctw_zp   0.4499  0.5990   0.5701      0.0939  0.1176  0.2011  0.1471  0.0366              0.6684   0.2518
+EC_shuf_zp  0.4345  0.5909   0.5470      0.0569  0.1058  0.1965  0.1365  0.0452              0.5928   0.3081
+EC_gs_zp    0.4365  0.5975   0.5533      0.0339  0.1142  0.1997  0.1439  0.0420              0.6988   0.2516
+EC_nnls_zp  0.4125  0.5577   0.5076      0.0318  0.0896  0.2458  0.1272  0.0372              0.5966   0.3868
+-- EC_ctw_zp minus E_raw: per-slice dARI, then summary
+   151507:+0.022  151508:+0.014  151669:+0.057  151673:+0.024
+   dARI=+0.0293 pos=4/4 donors+=3/3 (D1:+0.018 D2:+0.057 D3:+0.024) dNMI=+0.0225 dmacroF1=+0.0321 dbF1=+0.0059 dAgree=-0.0518
+-- EC_ctw_zp minus E_zp: per-slice dARI, then summary
+   151507:+0.024  151508:+0.039  151669:+0.023  151673:-0.001
+   dARI=+0.0209 pos=3/4 donors+=2/3 (D1:+0.031 D2:+0.023 D3:-0.001) dNMI=+0.0180 dmacroF1=+0.0053 dbF1=+0.0114 dAgree=-0.0163
+-- EC_ctw_zp minus EC_shuf_zp: per-slice dARI, then summary
+   151507:+0.030  151508:+0.035  151669:-0.011  151673:+0.007
+   dARI=+0.0155 pos=3/4 donors+=2/3 (D1:+0.033 D2:-0.011 D3:+0.007) dNMI=+0.0081 dmacroF1=+0.0230 dbF1=+0.0106 dAgree=+0.0756
+
+=========== DEV (4 round-1 slices) | L0-L2 | n_init=5 | n_slices=4 ===========
+               ARI     NMI  macroF1  minLayerF1      bP      bR     bF1  ARI_sd  seed_agreement_ARI  fit_sec
+arm
+E_raw       0.4309  0.5822   0.5492      0.0980  0.0981  0.2506  0.1374  0.0172              0.8298   1.7025
+E_zp        0.4387  0.5880   0.5681      0.0916  0.1000  0.2314  0.1365  0.0150              0.8341   2.0304
+EC_ctw_z    0.4522  0.6019   0.5964      0.1553  0.0978  0.1649  0.1221  0.0299              0.7247   3.7479
+EC_ctw_zp   0.4677  0.6109   0.5832      0.0657  0.1193  0.2070  0.1497  0.0300              0.8420   1.2495
+EC_shuf_zp  0.4292  0.5892   0.5593      0.0807  0.1032  0.1895  0.1323  0.0273              0.7229   1.3855
+EC_gs_zp    0.4659  0.6053   0.5774      0.0614  0.1177  0.2020  0.1479  0.0417              0.8218   1.2397
+EC_nnls_zp  0.3820  0.5190   0.4850      0.0487  0.0859  0.3351  0.1309  0.0385              0.7141   1.8829
+-- EC_ctw_zp minus E_raw: per-slice dARI, then summary
+   151507:+0.028  151508:+0.020  151669:+0.070  151673:+0.029
+   dARI=+0.0368 pos=4/4 donors+=3/3 (D1:+0.024 D2:+0.070 D3:+0.029) dNMI=+0.0286 dmacroF1=+0.0339 dbF1=+0.0123 dAgree=+0.0122
+-- EC_ctw_zp minus E_zp: per-slice dARI, then summary
+   151507:+0.030  151508:+0.073  151669:-0.007  151673:+0.020
+   dARI=+0.0289 pos=3/4 donors+=2/3 (D1:+0.052 D2:-0.007 D3:+0.020) dNMI=+0.0229 dmacroF1=+0.0150 dbF1=+0.0132 dAgree=+0.0079
+-- EC_ctw_zp minus EC_shuf_zp: per-slice dARI, then summary
+   151507:+0.000  151508:+0.026  151669:+0.124  151673:+0.003
+   dARI=+0.0385 pos=4/4 donors+=3/3 (D1:+0.013 D2:+0.124 D3:+0.003) dNMI=+0.0217 dmacroF1=+0.0238 dbF1=+0.0175 dAgree=+0.1191
+
+=========== DEV (4 round-1 slices) | L0-L4 | n_init=1 | n_slices=4 ===========
+               ARI     NMI  macroF1  minLayerF1      bP      bR     bF1  ARI_sd  seed_agreement_ARI  fit_sec
+arm
+E_raw       0.4467  0.6055   0.5629      0.1085  0.1134  0.1653  0.1336  0.0303              0.7111   0.9353
+E_zp        0.4181  0.5891   0.5298      0.0194  0.1031  0.1297  0.1135  0.0407              0.6704   0.7825
+EC_ctw_z    0.4567  0.6124   0.5800      0.0659  0.1185  0.1250  0.1212  0.0410              0.6190   1.4609
+EC_ctw_zp   0.4691  0.6172   0.5681      0.0306  0.1401  0.1537  0.1457  0.0613              0.6731   0.4993
+EC_shuf_zp  0.4378  0.5976   0.5402      0.0616  0.1290  0.1428  0.1341  0.0504              0.5978   0.5600
+EC_gs_zp    0.4593  0.6083   0.5595      0.0257  0.1212  0.1374  0.1280  0.0635              0.6533   0.4904
+EC_nnls_zp  0.4189  0.5690   0.5092      0.0439  0.1004  0.1852  0.1287  0.0580              0.6946   0.9241
+-- EC_ctw_zp minus E_raw: per-slice dARI, then summary
+   151507:-0.017  151508:-0.018  151669:+0.111  151673:+0.014
+   dARI=+0.0224 pos=2/4 donors+=2/3 (D1:-0.018 D2:+0.111 D3:+0.014) dNMI=+0.0116 dmacroF1=+0.0052 dbF1=+0.0122 dAgree=-0.0380
+-- EC_ctw_zp minus E_zp: per-slice dARI, then summary
+   151507:+0.028  151508:+0.016  151669:+0.104  151673:+0.056
+   dARI=+0.0510 pos=4/4 donors+=3/3 (D1:+0.022 D2:+0.104 D3:+0.056) dNMI=+0.0281 dmacroF1=+0.0383 dbF1=+0.0322 dAgree=+0.0027
+-- EC_ctw_zp minus EC_shuf_zp: per-slice dARI, then summary
+   151507:+0.025  151508:+0.020  151669:+0.060  151673:+0.020
+   dARI=+0.0313 pos=4/4 donors+=3/3 (D1:+0.022 D2:+0.060 D3:+0.020) dNMI=+0.0196 dmacroF1=+0.0279 dbF1=+0.0116 dAgree=+0.0753
+
+-- per-layer F1, held-out slices, L0-L2, first n_init (mean over slices with that layer)
+            F1[Layer_1]  F1[Layer_2]  F1[Layer_3]  F1[Layer_4]  F1[Layer_5]  F1[Layer_6]  F1[WM]
+arm
+E_raw             0.801        0.447        0.587        0.200        0.561        0.486   0.894
+E_zp              0.732        0.523        0.584        0.182        0.599        0.524   0.890
+EC_ctw_z          0.799        0.409        0.582        0.164        0.592        0.564   0.861
+EC_ctw_zp         0.725        0.429        0.585        0.247        0.570        0.525   0.863
+EC_shuf_zp        0.757        0.445        0.583        0.238        0.657        0.492   0.886
+EC_gs_zp          0.742        0.469        0.588        0.214        0.562        0.515   0.863
+EC_nnls_zp        0.757        0.314        0.664        0.147        0.548        0.575   0.871
+
+Saved to D:\paper\n4_composition_pilot\n4_confirm_v2_labels_v1_20261213_231554
+Decision rules are in N4_CONFIRM_V2_PLAN_20261214.md (fixed before running). Held-out = not used for
+N4 selection; all 12 slices were used in the earlier CellCharter study, so this is NOT an independent test.
