@@ -1,3 +1,11 @@
+# 最新检查点：N4云端真实数据跨环境复现完成（2026-12-14）
+
+- ChatGPT云端实际运行3片×7分支×5种子，105/105唯一配置收敛，105/105与Windows预测分区ARI=1；七个评价指标的最大绝对配对差均0。中断后第三片单独续跑。原N4精度STOP维持。
+- [云端复现记录](n4_composition_20261213/cloud_replication/20261214/CLOUD_REPLICATION_REPORT.md) 与 [汇总CSV](n4_composition_20261213/cloud_replication/20261214/summary.csv)。仅归档派生汇总；用户原ZIP及spot级数据未上传公开仓库。
+- 轻量CPU实验可由ChatGPT云端分批执行。当前三片输入非独立测试，不证明其他模型/环境均可复现；GPU、长期运行和Actions尚未验证。下一步不再因怀疑电脑而重复N4，按v1.4审查其他优势或候选。
+
+---
+
 # 最新检查点：N4 v2确认完成（2026-12-13）
 
 - 用户真实日志：12片预检、4片复现通过，1260/1260 GMM收敛；[完整日志和多维审查](n4_composition_20261213/pilot_results/20261213_231554/N4_V2_RESULT_AND_HANDOFF.md)。
