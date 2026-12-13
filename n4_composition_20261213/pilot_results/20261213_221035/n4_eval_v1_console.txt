@@ -1,0 +1,107 @@
+-slices 151507 151508 151669 151673 2>&1 | Tee-Object -FilePath "D:\paper\n4_eval_v1_console.txt"
+>> }
+remote: Enumerating objects: 18, done.
+remote: Counting objects: 100% (18/18), done.
+remote: Compressing objects: 100% (13/13), done.
+remote: Total 15 (delta 4), reused 7 (delta 1), pack-reused 0 (from 0)
+Unpacking objects: 100% (15/15), 22.04 KiB | 265.00 KiB/s, done.
+From https://github.com/Hisery123/AWCST-incremental-research
+ * branch            main       -> FETCH_HEAD
+   4b524a4..2a3a784  main       -> origin/main
+Updating 4b524a4..2a3a784
+Fast-forward
+ PROJECT_STATE.md                                   |   8 +
+ .../N4_CONFIRM_V2_PLAN_20261214.md                 | 127 +++++++++++
+ n4_composition_20261213/n4_confirm_v2.py           | 224 ++++++++++++++++++
+ n4_composition_20261213/n4_eval_v1_predictions.py  |  88 ++++++++
+ n4_composition_20261213/n4_metrics.py              |  96 ++++++++
+ .../20261212_233443/N4_V1_RESULT_AND_HANDOFF.md    |  40 ++++
+ .../n4_composition_pilot_console.txt               | 251 +++++++++++++++++++++
+ 7 files changed, 834 insertions(+)
+ create mode 100644 n4_composition_20261213/N4_CONFIRM_V2_PLAN_20261214.md
+ create mode 100644 n4_composition_20261213/n4_confirm_v2.py
+ create mode 100644 n4_composition_20261213/n4_eval_v1_predictions.py
+ create mode 100644 n4_composition_20261213/n4_metrics.py
+ create mode 100644 n4_composition_20261213/pilot_results/20261212_233443/N4_V1_RESULT_AND_HANDOFF.md
+ create mode 100644 n4_composition_20261213/pilot_results/20261212_233443/n4_composition_pilot_console.txt
+[151507] 100 prediction files evaluated
+[151508] 100 prediction files evaluated
+[151669] 100 prediction files evaluated
+[151673] 100 prediction files evaluated
+
+=========== L0-L2: mean over slices ===========
+                             ARI     NMI  macroF1  minLayerF1      bP      bR     bF1  ARI_sd  seed_agreement_ARI
+arm
+C_only-CTW_SoftOpt        0.1081  0.2015   0.3191      0.0642  0.0763  0.6876  0.1361  0.0405              0.4940
+C_only-NNLS_all           0.1222  0.2229   0.3119      0.0190  0.0761  0.4434  0.1282  0.0425              0.6109
+E+C-CTW_SoftOpt-pca15     0.4499  0.5990   0.5701      0.0939  0.1176  0.2011  0.1471  0.0366              0.6684
+E+C-CTW_SoftOpt           0.4372  0.5926   0.5648      0.0998  0.0973  0.1953  0.1281  0.0369              0.6551
+E+C-EqualWeight           0.4173  0.5859   0.5638      0.1458  0.0906  0.2022  0.1215  0.0405              0.6786
+E+C-GlobalStacking        0.4382  0.5863   0.5561      0.0855  0.1003  0.2237  0.1352  0.0354              0.6514
+E+C-NNLS_all              0.2299  0.3883   0.3689      0.0063  0.0771  0.2164  0.1121  0.0874              0.6213
+E+C_shuffled-CTW_SoftOpt  0.3948  0.5488   0.5366      0.1016  0.0842  0.2713  0.1269  0.0424              0.6583
+E_scVIrawbaseline         0.4206  0.5765   0.5380      0.0506  0.1017  0.2459  0.1411  0.0141              0.7202
+E_scVIz                   0.4273  0.5757   0.5482      0.0536  0.1024  0.2332  0.1402  0.0326              0.7059
+-- paired difference vs E_scVIrawbaseline (mean; slices >0 of 4)
+   C_only-CTW_SoftOpt             dARI=-0.3125(0)  dmacroF1=-0.2190(0)  dminLayerF1=+0.0135(3)  dbP=-0.0254(0)  dbR=+0.4416(4)  dseed_agreement_ARI=-0.2263(0)
+   C_only-NNLS_all                dARI=-0.2984(0)  dmacroF1=-0.2261(0)  dminLayerF1=-0.0316(0)  dbP=-0.0256(0)  dbR=+0.1975(4)  dseed_agreement_ARI=-0.1094(0)
+   E+C-CTW_SoftOpt-pca15          dARI=+0.0293(4)  dmacroF1=+0.0321(4)  dminLayerF1=+0.0432(3)  dbP=+0.0159(2)  dbR=-0.0449(1)  dseed_agreement_ARI=-0.0518(1)
+   E+C-CTW_SoftOpt                dARI=+0.0166(4)  dmacroF1=+0.0268(3)  dminLayerF1=+0.0492(4)  dbP=-0.0044(1)  dbR=-0.0506(1)  dseed_agreement_ARI=-0.0651(0)
+   E+C-EqualWeight                dARI=-0.0033(1)  dmacroF1=+0.0257(2)  dminLayerF1=+0.0952(3)  dbP=-0.0111(1)  dbR=-0.0437(0)  dseed_agreement_ARI=-0.0416(1)
+   E+C-GlobalStacking             dARI=+0.0176(3)  dmacroF1=+0.0181(3)  dminLayerF1=+0.0349(3)  dbP=-0.0014(2)  dbR=-0.0222(1)  dseed_agreement_ARI=-0.0689(1)
+   E+C-NNLS_all                   dARI=-0.1907(0)  dmacroF1=-0.1691(0)  dminLayerF1=-0.0443(0)  dbP=-0.0246(1)  dbR=-0.0296(1)  dseed_agreement_ARI=-0.0989(2)
+   E+C_shuffled-CTW_SoftOpt       dARI=-0.0258(1)  dmacroF1=-0.0015(1)  dminLayerF1=+0.0510(3)  dbP=-0.0175(0)  dbR=+0.0254(2)  dseed_agreement_ARI=-0.0619(1)
+   E_scVIz                        dARI=+0.0067(4)  dmacroF1=+0.0102(2)  dminLayerF1=+0.0030(1)  dbP=+0.0007(2)  dbR=-0.0127(1)  dseed_agreement_ARI=-0.0143(2)
+-- per-layer F1 (mean over slices; layers absent in a slice are skipped)
+                          F1[Layer_1]  F1[Layer_2]  F1[Layer_3]  F1[Layer_4]  F1[Layer_5]  F1[Layer_6]  F1[WM]
+arm
+C_only-CTW_SoftOpt              0.454        0.143        0.393        0.121        0.323        0.231   0.616
+C_only-NNLS_all                 0.448        0.080        0.505        0.033        0.170        0.298   0.669
+E+C-CTW_SoftOpt-pca15           0.831        0.493        0.647        0.200        0.642        0.472   0.780
+E+C-CTW_SoftOpt                 0.831        0.476        0.663        0.182        0.636        0.472   0.770
+E+C-EqualWeight                 0.859        0.433        0.604        0.284        0.596        0.453   0.797
+E+C-GlobalStacking              0.838        0.464        0.656        0.176        0.598        0.473   0.769
+E+C-NNLS_all                    0.572        0.056        0.600        0.041        0.309        0.248   0.750
+E+C_shuffled-CTW_SoftOpt        0.818        0.435        0.578        0.253        0.590        0.381   0.765
+E_scVIrawbaseline               0.801        0.519        0.638        0.125        0.657        0.396   0.751
+E_scVIz                         0.818        0.520        0.653        0.158        0.656        0.370   0.774
+
+=========== L0-L4: mean over slices ===========
+                             ARI     NMI  macroF1  minLayerF1      bP      bR     bF1  ARI_sd  seed_agreement_ARI
+arm
+C_only-CTW_SoftOpt        0.2520  0.3732   0.4158      0.0835  0.0786  0.5771  0.1371  0.0720              0.4844
+C_only-NNLS_all           0.1503  0.2617   0.3363      0.0172  0.0768  0.3723  0.1247  0.0167              0.7218
+E+C-CTW_SoftOpt-pca25     0.4691  0.6172   0.5681      0.0306  0.1401  0.1537  0.1457  0.0613              0.6731
+E+C-CTW_SoftOpt           0.4566  0.6226   0.5855      0.0833  0.1268  0.1414  0.1334  0.0374              0.6852
+E+C-EqualWeight           0.4558  0.6210   0.5741      0.0334  0.1275  0.1421  0.1340  0.0599              0.7116
+E+C-GlobalStacking        0.4719  0.6302   0.5880      0.0303  0.1262  0.1456  0.1345  0.0315              0.8126
+E+C-NNLS_all              0.2670  0.4443   0.4063      0.0137  0.0848  0.1434  0.1058  0.0911              0.6745
+E+C_shuffled-CTW_SoftOpt  0.4384  0.6002   0.5709      0.0957  0.1113  0.1645  0.1300  0.0504              0.6996
+E_scVIrawbaseline         0.4467  0.6055   0.5629      0.1085  0.1134  0.1653  0.1336  0.0303              0.7111
+E_scVIz                   0.4472  0.6059   0.5787      0.1290  0.1129  0.1556  0.1297  0.0296              0.7162
+-- paired difference vs E_scVIrawbaseline (mean; slices >0 of 4)
+   C_only-CTW_SoftOpt             dARI=-0.1947(0)  dmacroF1=-0.1472(0)  dminLayerF1=-0.0249(2)  dbP=-0.0348(0)  dbR=+0.4118(4)  dseed_agreement_ARI=-0.2268(0)
+   C_only-NNLS_all                dARI=-0.2964(0)  dmacroF1=-0.2266(0)  dminLayerF1=-0.0913(1)  dbP=-0.0366(0)  dbR=+0.2070(4)  dseed_agreement_ARI=+0.0107(2)
+   E+C-CTW_SoftOpt-pca25          dARI=+0.0224(2)  dmacroF1=+0.0052(3)  dminLayerF1=-0.0779(2)  dbP=+0.0268(3)  dbR=-0.0116(2)  dseed_agreement_ARI=-0.0380(2)
+   E+C-CTW_SoftOpt                dARI=+0.0098(2)  dmacroF1=+0.0226(2)  dminLayerF1=-0.0252(1)  dbP=+0.0134(3)  dbR=-0.0239(1)  dseed_agreement_ARI=-0.0259(2)
+   E+C-EqualWeight                dARI=+0.0091(2)  dmacroF1=+0.0112(2)  dminLayerF1=-0.0750(1)  dbP=+0.0142(3)  dbR=-0.0232(1)  dseed_agreement_ARI=+0.0005(2)
+   E+C-GlobalStacking             dARI=+0.0252(3)  dmacroF1=+0.0251(3)  dminLayerF1=-0.0781(1)  dbP=+0.0128(3)  dbR=-0.0197(1)  dseed_agreement_ARI=+0.1014(3)
+   E+C-NNLS_all                   dARI=-0.1798(0)  dmacroF1=-0.1566(0)  dminLayerF1=-0.0948(1)  dbP=-0.0286(0)  dbR=-0.0219(1)  dseed_agreement_ARI=-0.0367(2)
+   E+C_shuffled-CTW_SoftOpt       dARI=-0.0083(2)  dmacroF1=+0.0080(2)  dminLayerF1=-0.0128(1)  dbP=-0.0021(1)  dbR=-0.0008(3)  dseed_agreement_ARI=-0.0116(2)
+   E_scVIz                        dARI=+0.0005(1)  dmacroF1=+0.0158(3)  dminLayerF1=+0.0205(2)  dbP=-0.0005(3)  dbR=-0.0097(2)  dseed_agreement_ARI=+0.0051(3)
+-- per-layer F1 (mean over slices; layers absent in a slice are skipped)
+                          F1[Layer_1]  F1[Layer_2]  F1[Layer_3]  F1[Layer_4]  F1[Layer_5]  F1[Layer_6]  F1[WM]
+arm
+C_only-CTW_SoftOpt              0.648        0.201        0.487        0.115        0.426        0.309   0.762
+C_only-NNLS_all                 0.531        0.112        0.538        0.025        0.172        0.340   0.690
+E+C-CTW_SoftOpt-pca25           0.821        0.480        0.668        0.134        0.671        0.502   0.769
+E+C-CTW_SoftOpt                 0.878        0.477        0.647        0.229        0.658        0.437   0.851
+E+C-EqualWeight                 0.800        0.460        0.660        0.187        0.670        0.477   0.819
+E+C-GlobalStacking              0.822        0.525        0.703        0.162        0.655        0.462   0.859
+E+C-NNLS_all                    0.691        0.175        0.616        0.081        0.231        0.386   0.734
+E+C_shuffled-CTW_SoftOpt        0.873        0.497        0.638        0.229        0.631        0.487   0.747
+E_scVIrawbaseline               0.756        0.559        0.678        0.190        0.682        0.418   0.771
+E_scVIz                         0.774        0.568        0.679        0.226        0.669        0.438   0.812
+
+Saved to D:\paper\n4_composition_pilot\n4_eval_v1preds_20261213_221035
+Exploratory re-evaluation of already seen development predictions; labels used only for scoring.
