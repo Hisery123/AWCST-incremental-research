@@ -1,3 +1,10 @@
+# 最新检查点：N5 v2 输入扰动稳定性诊断完成（2026-12-14）
+
+- [冻结计划](n5_fusion_20261214/stability_confirm_v2/PLAN.md)、[结果与交接](n5_fusion_20261214/stability_confirm_v2/REPORT.md)、[13臂汇总](n5_fusion_20261214/stability_confirm_v2/summary.csv)。468个完整配置；v1精度FAIL、v2稳定性FAIL。five_local 0.7685 vs CC_pair 0.8798、five_equal 0.8102，质量护栏通过。保留两轮同框架局部权重相对全局/随机/等权的平均ARI优势，非独立确认；不无限调参。
+- 用户目标为有实质自主改动、至少一项有价值指标在明确条件下占优。N5暂保留为候选，未证明原创性或可发表性；建议转其他候选。原始数据和spot预测不公开；完整本轮下载包 N5_stability_confirm_20261214.zip。
+
+---
+
 # 最新检查点：N5云端融合小试完成（2026-12-14）
 
 - 540个唯一配置，360份新融合预测，180历史基线ARI完全复现，零新神经网络训练。[N5结果与交接](n5_fusion_20261214/N5_REPORT_AND_HANDOFF.md)，[汇总](n5_fusion_20261214/summary.csv)。
