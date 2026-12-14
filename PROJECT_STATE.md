@@ -1,3 +1,11 @@
+# 最新检查点：N5云端融合小试完成（2026-12-14）
+
+- 540个唯一配置，360份新融合预测，180历史基线ARI完全复现，零新神经网络训练。[N5结果与交接](n5_fusion_20261214/N5_REPORT_AND_HANDOFF.md)，[汇总](n5_fusion_20261214/summary.csv)。
+- 原双模型局部加权精度目标FAIL（ARI -.0153 vs CC，5/12正）。五模型局部加权ARI .4285 vs CC .4377，但seed agreement .8592 vs .8190、边界F1 .1348 vs .1164；macroF1 -.0125，非劣未证。相对等权融合seed agreement +.17765（12/12），保留稳定性SIGNAL。
+- 下一步只考虑一次匹配技术种子/信息预算的稳定性确认；不追认精度PASS。新目标待冻结。N4 STOP、N6 SIGNAL不变。12片历史已见；无独立测试。完整预测、脚本和CSV通过用户下载包交付，公开仓库仅存汇总。
+
+---
+
 # 最新检查点：N6互补性云端诊断完成（2026-12-14）
 
 - 408份历史预测、12片、3供体、47329有标注位点，288份E5a原始SHA/历史ARI/NMI复核通过，零新增训练。见 [N6云端诊断及交接](n6_complementarity_20261214/N6_REPORT_AND_HANDOFF.md) 和 [方法汇总](n6_complementarity_20261214/method_summary.csv)（四位小数汇总）。
