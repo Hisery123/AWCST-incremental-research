@@ -1,0 +1,7 @@
+method,depth,ari,nmi,macro_f1,small_f1,boundary_f1
+CellCharter,full,0.4151,0.5933,0.5777,0.7115,0.0960
+CellCharter,low10,0.2685,0.3632,0.4131,0.3471,0.1490
+BANKSY,full,0.3079,0.4545,0.3943,0.1649,0.1313
+BANKSY,low10,0.2807,0.3740,0.3885,0.2475,0.1362
+BayesSpace,full,0.3255,0.5295,0.4347,0.1899,0.0895
+BayesSpace,low10,0.3170,0.4447,0.4138,0.4154,0.0961
