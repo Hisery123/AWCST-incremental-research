@@ -1,3 +1,10 @@
+# 最新检查点：N9轻量化小试完成（2026-12-15）
+
+- 2历史开发片、2供体、2深度、6臂、3技术种子，72/72新GMM拟合收敛，零神经训练。[结果与交接](n9_lightweight_20261215/N9_REPORT_AND_HANDOFF.md)，[六位小数派生汇总](n9_lightweight_20261215/summary_rounded.csv)。主低深度ARI目标FAIL（joint vs uniform +.0162，未达.02，vs单因素均未达.005）。低深度边界F1 .1377 vs uniform .1172，两片正；vs similarity .1353，仅+.0024且1/2正，联合贡献待验证。完整代码和输出交付用户ZIP；未上传原始表达及逐位点数据。
+- 推荐一次冻结的低深度边界定向确认（更多开发片、独立下采样实现、全深度范围、强简单对照），非已完成实验。若不超越仅相似度则停止联合机制。所有历史片仍非独立测试。未测同条件scVI时间，不宣称提速；N4/N5原FAIL保持。用户目标是自主方法且特定有意义指标占优，正式原创性需近邻查新及独立验证。
+
+---
+
 # 最新检查点：N5 v2 输入扰动稳定性诊断完成（2026-12-14）
 
 - [冻结计划](n5_fusion_20261214/stability_confirm_v2/PLAN.md)、[结果与交接](n5_fusion_20261214/stability_confirm_v2/REPORT.md)、[13臂汇总](n5_fusion_20261214/stability_confirm_v2/summary.csv)。468个完整配置；v1精度FAIL、v2稳定性FAIL。five_local 0.7685 vs CC_pair 0.8798、five_equal 0.8102，质量护栏通过。保留两轮同框架局部权重相对全局/随机/等权的平均ARI优势，非独立确认；不无限调参。
