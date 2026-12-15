@@ -1,0 +1,10 @@
+# N11既有实验复审及N8补全路线（2026-12-15）
+
+## 实际完成：只读再分析，不新增训练
+从本仓库 results_v2/all_metrics.csv 读取1740行，选 M0_fixedw 与 C_gate 共288行，按切片、训练seed、评价输入、聚类器、后处理配对144组，唯一配对144，全部status=ok。表中除tag、fusion、评价/训练输出、run_dir外配置字段均相同。4片（151507/151508 D1，151669 D2，151673 D3），3技术seed，3供体。全部12种评价配置见派生CSV，非原作者AWCST正式复现。P1冻结主配置 rec_pca20/mclust_EEE/none +.014846，6/12，原精度FAIL不变。rec_pca50/mclust/none +.021651、8/12、2/3供体正，属于事后观察，不能替换冻结主终点。emb/mclust/none +.112449，11/12、3/3供体正，NMI+.091160；emb/mclust/refine50 +.117572、8/12，三个供体正；emb/kmeans/none -.038887，明确聚类器依赖。门控未精修emb均值 .441447 仍低于固定权重原主rec .473642。门控emb/mclust/refine50 .519308，高于固定权重rec_pca50/mclust/refine50 .487797，但为事后输出选择、不能证明一般优势。历史训练时间12个唯一配对 43.7333→19.3167s，12/12更短，降幅48.77%–63.07%，未控制运行顺序、设备负载或测端到端/峰值资源。
+读取 v2/awcst2.py 与 v2/grid.py：GlobalFusion为全spot scaled_dot_product_attention，GateFusion为逐spot两视图attention，借鉴MGCN-DCL而非无先例原创。注意仅融合运算复杂度由N平方降至N线性（固定维数），Loss.nce_per_spot仍显式构造N×N logits，整模型训练仍有二次项，不能宣传整体线性复杂度或实测显存降幅。原AWCST无完整源码，复现中的注意力作用轴有歧义；不能以本地复现对照宣称超过原作者方法。N11保留条件性表征/效率SIGNAL，不是GO-FULL。若导师认可轻量化兼表示价值，先执行原Claude v2/zero_train_check.py，再预登记固定嵌入/重构输出、同聚类协议、时间/峰值、简单替代及质量护栏，在新样本确认；没有足够证据前不再调参。
+
+## N8实际阻断及下一步（未运行）
+本次重新检查云端Python3.13.5有torch、numpy/scipy/sklearn/h5py，缺scanpy/anndata/scvi/banksy/igraph/leidenalg、Rscript不可用。已读st-clustering-research历史E5a冻结协议、最终审计及BANKSY/BayesSpace v1.1/CellCharter预处理入口；原数据为10x filtered_feature_bc_matrix.h5及spots_aligned.csv，不直接把已上传h5ad/PCA代理当作同协议官方低深度结果。优先复用原Windows环境（或Claude能实配的云环境）。只读预检Python、隔离BANKSY库、R4.5.1及原始10x文件，禁止安装/覆盖历史结果。预检通过后另建N8 runner，将同一个固定二项下采样实现用于三方法，151507/151669，full与10%保留，首轮1 seed（22911聚类/训练按历史协议，新的thinning seed须在正式运行前冻结）。共12个方法×切片×深度运行配置；只有能够确认完全相同输入和协议的full才可复用。复用原HVG、K规则（Oracle-K意图组，保留实际K差异）、官方API、聚类预算；先保存预测再评分，标签只用于评价和已固定K。报告整体ARI/NMI、macroF1、小参考层F1（≤10%已标注位点；非连通小域）、边界P/R/F1、绝对低深度性能和退化幅度；两历史开发供体，诊断非正式独立验证。低深度出现零UMI位点或过滤后spot变化必须预登记并保留相同评价mask或单列不可比，不默默删除。当前没有新成熟模型训练结果。N8尚未完成；N11仅复审。
+## 如果全部候选不够强
+不事后降门槛或选择性报告。先依据N8确定成熟模型的具体失效场景，若存在可复核问题再登记最多一个以实际应用为核心的低成本候选；若无实质信号，与导师确认第五章是否可调整为可复现比较/适用性诊断（N6互补性、低深度、小层、边界、可信度）或以已完成的前两篇方法贡献为核心，第三章/第五章作为系统评估。若必须独立新算法，优先换公开源码可复现的母体或数据/任务，保留完整负结果，不能保证发文。以上为建议，不擅自改学位论文任务。读本项目总控与共享v1.4、AGENTS、原计划和Claude复审，未重载第三方SKILL或新做全面查新。
