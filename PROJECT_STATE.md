@@ -1,3 +1,11 @@
+# 最新检查点：N9 v2低深度边界定向小试完成（2026-12-15）
+
+- 324/324唯一新GMM拟合收敛；2历史开发片、3深度、3新下采样种子、6臂、3 GMM种子。零神经训练。[冻结方案](n9_lightweight_20261215/boundary_confirm_v2/PLAN.md)、[结果报告](n9_lightweight_20261215/boundary_confirm_v2/REPORT.md)、[全臂汇总](n9_lightweight_20261215/boundary_confirm_v2/summary.csv)。
+- 边界主目标FAIL：joint vs uniform +.013247、vs similarity +.004380，未达.015/.005；macroF1 vs uniform -.024626，超容忍.02。50%保留深度条件性边界优势保留，但不追认为PASS。v1精度FAIL维持，停止联合机制默认调参。仅两供体、非独立验证。
+- 建议下一步优先审查AWCST既有轻量化证据，另行冻结公平效率目标；或N10，均未执行。完整本轮结果ZIP交付用户；公开仓库仅汇总，无原始数据及spot级预测。
+
+---
+
 # 最新检查点：N9轻量化小试完成（2026-12-15）
 
 - 2历史开发片、2供体、2深度、6臂、3技术种子，72/72新GMM拟合收敛，零神经训练。[结果与交接](n9_lightweight_20261215/N9_REPORT_AND_HANDOFF.md)，[六位小数派生汇总](n9_lightweight_20261215/summary_rounded.csv)。主低深度ARI目标FAIL（joint vs uniform +.0162，未达.02，vs单因素均未达.005）。低深度边界F1 .1377 vs uniform .1172，两片正；vs similarity .1353，仅+.0024且1/2正，联合贡献待验证。完整代码和输出交付用户ZIP；未上传原始表达及逐位点数据。
