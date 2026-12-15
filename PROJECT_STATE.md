@@ -1,3 +1,10 @@
+# 最新检查点：Claude原12路线续做（2026-12-15）
+
+- [N8部分诊断、N10、N12实验报告](remaining_routes_20261215/REPORT_AND_HANDOFF.md)。N10 90/90新GMM拟合收敛、15历史基线复现；adaptive边界与质量门槛FAIL。N12 120历史预测、720项评分、无新拟合，joint AUROC .6179、AURC .3102，但risk70及边界/小层覆盖护栏FAIL。N10/N12不继续默认调参。
+- N8仅复用N9历史结果作困难场景诊断：10%深度先平滑PCA小层F1 .3017 vs 均匀环聚合 .2379，非新技术。原CellCharter/BANKSY/BayesSpace低深度重跑尚未完成，当前云端依赖缺失；优先补完原N8的成熟模型对照。N11匹配效率验证亦未做。完整代码/指标/预测下载包交付用户，公开仓库仅派生汇总。
+
+---
+
 # 最新检查点：N9 v2低深度边界定向小试完成（2026-12-15）
 
 - 324/324唯一新GMM拟合收敛；2历史开发片、3深度、3新下采样种子、6臂、3 GMM种子。零神经训练。[冻结方案](n9_lightweight_20261215/boundary_confirm_v2/PLAN.md)、[结果报告](n9_lightweight_20261215/boundary_confirm_v2/REPORT.md)、[全臂汇总](n9_lightweight_20261215/boundary_confirm_v2/summary.csv)。
